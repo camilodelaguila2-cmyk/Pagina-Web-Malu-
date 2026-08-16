@@ -1,0 +1,2934 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MALU CREATIVA | Creatividad sin límites</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#05030b;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:min(90%,1200px);
+    margin:auto;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(5,3,11,.82);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.navbar{
+    min-height:75px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.logo-icon{
+    width:43px;
+    height:43px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:13px;
+    background:linear-gradient(135deg,#8b5cf6,#ec4899,#f59e0b);
+    box-shadow:0 0 25px rgba(139,92,246,.5);
+}
+
+.logo span{
+    color:#8b5cf6;
+}
+
+.nav-menu{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-menu a{
+    color:#ddd6e8;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-menu a:hover{
+    color:#fff;
+}
+
+.menu-btn{
+    display:none;
+    border:none;
+    background:none;
+    color:#fff;
+    font-size:1.5rem;
+    cursor:pointer;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at 20% 20%,rgba(139,92,246,.30),transparent 30%),
+    radial-gradient(circle at 80% 30%,rgba(56,189,248,.18),transparent 30%),
+    radial-gradient(circle at 50% 90%,rgba(236,72,153,.15),transparent 35%),
+    #05030b;
+}
+
+.grid-background{
+    position:absolute;
+    inset:0;
+
+    background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+
+    background-size:60px 60px;
+
+    mask-image:linear-gradient(to bottom,black,transparent);
+}
+
+.light{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(80px);
+    opacity:.35;
+    animation:floatingLight 10s infinite alternate ease-in-out;
+}
+
+.light-one{
+    width:400px;
+    height:400px;
+    background:#8b5cf6;
+    top:-150px;
+    left:-100px;
+}
+
+.light-two{
+    width:350px;
+    height:350px;
+    background:#38bdf8;
+    right:-100px;
+    top:25%;
+}
+
+.light-three{
+    width:300px;
+    height:300px;
+    background:#ec4899;
+    bottom:-120px;
+    left:35%;
+}
+
+@keyframes floatingLight{
+    0%{transform:translate(0,0) scale(1);}
+    50%{transform:translate(40px,-30px) scale(1.1);}
+    100%{transform:translate(-20px,40px) scale(.95);}
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content{
+    position:relative;
+    z-index:5;
+    width:min(92%,1250px);
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+    padding-top:100px;
+}
+
+.welcome-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:9px 18px;
+    border-radius:50px;
+    background:rgba(139,92,246,.12);
+    border:1px solid rgba(139,92,246,.4);
+    color:#c4b5fd;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.welcome-title{
+    font-size:clamp(2.7rem,5vw,5rem);
+    line-height:1.05;
+    letter-spacing:-2px;
+    margin-bottom:25px;
+}
+
+.gradient{
+    display:block;
+    background:linear-gradient(90deg,white,#c4b5fd,#f0abfc,#fbbf24);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    background-size:200% auto;
+    animation:gradientText 5s linear infinite;
+}
+
+@keyframes gradientText{
+    to{background-position:200% center;}
+}
+
+.welcome-description,
+.hero-description{
+    max-width:650px;
+    color:#aaa1ba;
+    font-size:1.15rem;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.brand-name{
+    font-size:2rem;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.brand-name span{
+    color:#a78bfa;
+}
+
+.brand-slogan{
+    color:#c4b5fd;
+    font-style:italic;
+    margin-top:5px;
+    margin-bottom:22px;
+}
+
+.creative-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:30px;
+}
+
+.creative-tags span{
+    padding:8px 12px;
+    border-radius:50px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.1);
+    color:#ddd6e8;
+    font-size:.85rem;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:15px 25px;
+    border-radius:12px;
+    font-weight:800;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,#8b5cf6,#a855f7);
+    box-shadow:0 10px 30px rgba(139,92,246,.3);
+}
+
+.btn-primary:hover,
+.btn-outline:hover{
+    transform:translateY(-4px);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.25);
+    background:rgba(255,255,255,.05);
+}
+
+
+/* =========================
+   SHOWCASE HERO
+========================= */
+
+.creative-showcase{
+    position:relative;
+    height:530px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.showcase-glow{
+    position:absolute;
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(139,92,246,.35),transparent 65%);
+    filter:blur(10px);
+    animation:showcaseGlow 5s ease-in-out infinite alternate;
+}
+
+@keyframes showcaseGlow{
+    from{transform:scale(.9);opacity:.6;}
+    to{transform:scale(1.1);opacity:1;}
+}
+
+.showcase-card{
+    position:absolute;
+    width:210px;
+    height:250px;
+    padding:8px;
+    border-radius:22px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    box-shadow:0 25px 60px rgba(0,0,0,.45);
+    overflow:hidden;
+    transition:.4s;
+    z-index:3;
+}
+
+.showcase-card:hover{
+    transform:scale(1.08) translateY(-10px);
+    z-index:10;
+}
+
+.showcase-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:16px;
+    display:block;
+}
+
+.showcase-label{
+    position:absolute;
+    bottom:10px;
+    left:10px;
+    right:10px;
+    padding:8px;
+    border-radius:10px;
+    background:rgba(0,0,0,.7);
+    backdrop-filter:blur(8px);
+    text-align:center;
+    font-size:.8rem;
+    font-weight:bold;
+}
+
+.card-one{
+    top:150px;
+    left:500px;
+    transform:rotate(-10deg);
+}
+
+.card-two{
+    bottom:-45px;
+    left:10px;
+    transform:rotate(6deg);
+}
+
+.card-three{
+    top:-200px;
+    right:300px;
+    transform:rotate(6deg);
+}
+
+.showcase-center{
+    position:relative;
+    z-index:7;
+    width:190px;
+    height:190px;
+    border-radius:50%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(145deg,rgba(139,92,246,.3),rgba(236,72,153,.18));
+    border:1px solid rgba(255,255,255,.2);
+    backdrop-filter:blur(20px);
+    box-shadow:0 0 70px rgba(139,92,246,.4);
+    animation:centerFloat 5s ease-in-out infinite;
+}
+
+@keyframes centerFloat{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+}
+
+.center-icon{
+    width:55px;
+    height:55px;
+    border-radius:17px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#8b5cf6,#ec4899);
+    font-size:1.6rem;
+    margin-bottom:10px;
+}
+
+.showcase-center strong{
+    font-size:1.4rem;
+    letter-spacing:2px;
+    color:#c4b5fd;
+}
+
+.showcase-center span{
+    font-size:.9rem;
+    letter-spacing:3px;
+}
+
+.floating-symbol{
+    position:absolute;
+    width:55px;
+    height:55px;
+    border-radius:18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    font-size:1.5rem;
+    z-index:8;
+    animation:symbolFloat 4s ease-in-out infinite;
+}
+
+.symbol-one{top:10px;right:100px;}
+.symbol-two{bottom:45px;right:10px;animation-delay:1s;}
+.symbol-three{bottom:5px;left:5px;animation-delay:2s;}
+.symbol-four{top:120px;left:90px;animation-delay:1.5s;}
+
+@keyframes symbolFloat{
+    0%,100%{transform:translateY(0) rotate(0);}
+    50%{transform:translateY(-15px) rotate(8deg);}
+}
+
+
+/* =========================
+   SECCIONES
+========================= */
+
+.section{
+    padding:110px 0;
+}
+
+.section-dark{
+    background:#080511;
+}
+
+.section-title{
+    text-align:center;
+    max-width:750px;
+    margin:0 auto 60px;
+}
+
+.section-title small{
+    color:#a78bfa;
+    font-weight:bold;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-title h2{
+    font-size:clamp(2.3rem,5vw,4rem);
+    margin:12px 0 18px;
+}
+
+.section-title h2 span{
+    color:#a78bfa;
+}
+
+.section-title p{
+    color:#aaa1ba;
+    line-height:1.8;
+}
+
+
+/* =========================
+   SERVICIOS
+========================= */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.service-card{
+    position:relative;
+    padding:35px 30px;
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:22px;
+    background:rgba(255,255,255,.035);
+    overflow:hidden;
+    transition:.4s;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(139,92,246,.5);
+    box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+
+.service-icon{
+    width:65px;
+    height:65px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:18px;
+    background:rgba(139,92,246,.13);
+    color:#c4b5fd;
+    font-size:1.6rem;
+    margin-bottom:22px;
+}
+
+.service-card h3{
+    font-size:1.3rem;
+    margin-bottom:10px;
+}
+
+.service-card p{
+    color:#aaa1ba;
+    line-height:1.7;
+}
+
+
+/* =========================
+   GALERÍA
+========================= */
+
+.gallery{
+    background:linear-gradient(180deg,#080511,#05030b);
+}
+
+.gallery-filters{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:40px;
+}
+
+.filter-btn{
+    border:1px solid rgba(255,255,255,.12);
+    background:rgba(255,255,255,.05);
+    color:#ddd6e8;
+    padding:10px 18px;
+    border-radius:50px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+    background:#8b5cf6;
+    color:#fff;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.gallery-item{
+    overflow:hidden;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.1);
+    background:#0c0815;
+    transition:.4s;
+    cursor:pointer;
+}
+
+.gallery-item:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+}
+
+.gallery-image{
+    height:240px;
+    overflow:hidden;
+    background:#111;
+}
+
+.gallery-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:transform .5s ease;
+}
+
+.gallery-item:hover .gallery-image img{
+    transform:scale(1.07);
+}
+
+.gallery-info{
+    padding:20px;
+}
+
+.gallery-info small{
+    color:#a78bfa;
+    text-transform:uppercase;
+    font-weight:bold;
+}
+
+.gallery-info h3{
+    margin-top:7px;
+    margin-bottom:8px;
+}
+
+.gallery-info p{
+    color:#aaa1ba;
+    font-size:.95rem;
+    line-height:1.5;
+}
+
+
+/* =========================
+   VIDEOS
+========================= */
+
+.video-item{
+    cursor:default;
+}
+
+.video-container{
+    width:100%;
+    background:#000;
+    overflow:hidden;
+}
+
+.video-container iframe{
+    width:100%;
+    aspect-ratio:16/9;
+    height:auto;
+    display:block;
+    border:0;
+}
+
+
+/* =========================
+   VISOR
+========================= */
+
+.lightbox{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.94);
+    z-index:3000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+
+.lightbox.active{
+    display:flex;
+}
+
+.lightbox img{
+    max-width:92vw;
+    max-height:88vh;
+    object-fit:contain;
+    border-radius:12px;
+    box-shadow:0 0 60px rgba(139,92,246,.35);
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next{
+    position:absolute;
+    border:none;
+    border-radius:50%;
+    background:rgba(255,255,255,.1);
+    color:#fff;
+    cursor:pointer;
+    z-index:5;
+}
+
+.lightbox-close{
+    top:20px;
+    right:25px;
+    width:50px;
+    height:50px;
+    font-size:1.5rem;
+}
+
+.lightbox-prev,
+.lightbox-next{
+    top:50%;
+    transform:translateY(-50%);
+    width:55px;
+    height:55px;
+    font-size:1.5rem;
+}
+
+.lightbox-prev{left:20px;}
+.lightbox-next{right:20px;}
+
+.lightbox-prev:hover,
+.lightbox-next:hover,
+.lightbox-close:hover{
+    background:#8b5cf6;
+}
+
+.lightbox-title{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    background:rgba(0,0,0,.65);
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    text-align:center;
+}
+
+
+/* =========================
+   NOSOTROS
+========================= */
+
+.about{
+    background:#05030b;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.about-visual{
+    min-height:430px;
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,.1);
+    background:
+    radial-gradient(circle at 30% 30%,rgba(139,92,246,.3),transparent 30%),
+    radial-gradient(circle at 70% 70%,rgba(236,72,153,.2),transparent 30%),
+    #0c0815;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:8rem;
+    color:#a78bfa;
+}
+
+.about-content small{
+    color:#a78bfa;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.about-content h2{
+    font-size:clamp(2.2rem,5vw,4rem);
+    line-height:1.05;
+    margin:15px 0 25px;
+}
+
+.about-content p{
+    color:#aaa1ba;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.stats{
+    display:flex;
+    gap:45px;
+    margin-top:30px;
+}
+
+.stat strong{
+    display:block;
+    color:#c4b5fd;
+    font-size:2rem;
+}
+
+.stat span{
+    color:#aaa1ba;
+    font-size:.9rem;
+}
+
+
+/* =========================
+   PROCESO
+========================= */
+
+.process{
+    background:#080511;
+}
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.process-step{
+    text-align:center;
+    padding:30px 20px;
+}
+
+.step-number{
+    color:#a78bfa;
+    font-weight:900;
+    font-size:.9rem;
+}
+
+.step-icon{
+    width:75px;
+    height:75px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:15px auto 20px;
+    border-radius:50%;
+    background:rgba(139,92,246,.12);
+    color:#c4b5fd;
+    font-size:1.7rem;
+}
+
+.process-step h3{
+    margin-bottom:10px;
+}
+
+.process-step p{
+    color:#aaa1ba;
+    font-size:.95rem;
+    line-height:1.6;
+}
+
+
+/* =========================
+   CONTACTO
+========================= */
+
+.contact{
+    position:relative;
+    padding:100px 0;
+    overflow:hidden;
+    background:linear-gradient(135deg,#4c1d95,#7e22ce,#9d174d);
+}
+
+.contact-box{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.contact-box h2{
+    font-size:clamp(2.3rem,5vw,4rem);
+    margin-bottom:15px;
+}
+
+.contact-box p{
+    max-width:750px;
+    margin:0 auto 30px;
+    color:#ede9fe;
+    line-height:1.8;
+}
+
+.location-box{
+    max-width:650px;
+    margin:0 auto 30px;
+    padding:25px;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:20px;
+    background:rgba(0,0,0,.15);
+}
+
+.location-box i{
+    font-size:2rem;
+    margin-bottom:12px;
+    color:#fbbf24;
+}
+
+.location-box h3{
+    margin-bottom:8px;
+}
+
+.location-box p{
+    margin:0;
+}
+
+.shipping{
+    margin-top:12px;
+    font-weight:bold;
+    color:#fff!important;
+}
+
+.map-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:16px 28px;
+    border-radius:12px;
+    background:#fff;
+    color:#6d28d9;
+    font-weight:900;
+    transition:.3s;
+}
+
+.map-btn:hover{
+    transform:translateY(-5px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#030207;
+    padding-top:60px;
+}
+
+.footer-content{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:50px;
+    padding-bottom:50px;
+}
+
+.footer-description{
+    color:#aaa1ba;
+    max-width:450px;
+    margin-top:15px;
+    line-height:1.7;
+}
+
+.footer h3{
+    margin-bottom:20px;
+}
+
+.footer-links{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.footer-links a{
+    color:#aaa1ba;
+}
+
+.footer-links a:hover{
+    color:#fff;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.08);
+    text-align:center;
+    padding:20px;
+    color:#756d82;
+    font-size:.9rem;
+}
+
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.whatsapp-float{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:60px;
+    height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#25d366;
+    color:#fff;
+    font-size:1.8rem;
+    box-shadow:0 8px 30px rgba(0,0,0,.35);
+    z-index:999;
+    transition:.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-menu{
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        background:rgba(5,3,11,.97);
+        flex-direction:column;
+        gap:0;
+        max-height:0;
+        overflow:hidden;
+        transition:.4s;
+    }
+
+    .nav-menu.active{
+        max-height:500px;
+    }
+
+    .nav-menu li{
+        width:100%;
+        text-align:center;
+    }
+
+    .nav-menu a{
+        display:block;
+        padding:16px;
+    }
+
+    .hero-content{
+        grid-template-columns:1fr;
+        text-align:center;
+        padding-top:120px;
+    }
+
+    .welcome-description,
+    .hero-description{
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .creative-tags,
+    .buttons{
+        justify-content:center;
+    }
+
+    .creative-showcase{
+        order:-1;
+        height:420px;
+    }
+
+    .services-grid,
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .process-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-content{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+
+@media(max-width:600px){
+
+    .welcome-title{
+        font-size:2.5rem;
+    }
+
+    .creative-showcase{
+        height:340px;
+        transform:scale(.85);
+        margin-top:-20px;
+        margin-bottom:-20px;
+    }
+
+    .showcase-card{
+        width:160px;
+        height:200px;
+    }
+
+    .showcase-center{
+        width:145px;
+        height:145px;
+    }
+
+    .center-icon{
+        width:43px;
+        height:43px;
+        font-size:1.3rem;
+    }
+
+    .showcase-center strong{
+        font-size:1.1rem;
+    }
+
+    .showcase-center span{
+        font-size:.7rem;
+    }
+
+    .symbol-four{
+        left:50px;
+    }
+
+    .services-grid,
+    .gallery-grid,
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-visual{
+        min-height:320px;
+        font-size:6rem;
+    }
+
+    .stats{
+        justify-content:space-between;
+        gap:15px;
+    }
+
+    .footer-content{
+        grid-template-columns:1fr;
+    }
+
+    .whatsapp-float{
+        right:18px;
+        bottom:18px;
+    }
+
+    .lightbox{
+        padding:10px;
+    }
+
+    .lightbox img{
+        max-width:96vw;
+        max-height:80vh;
+    }
+
+    .lightbox-prev,
+    .lightbox-next{
+        width:45px;
+        height:45px;
+    }
+
+    .lightbox-prev{
+        left:8px;
+    }
+
+    .lightbox-next{
+        right:8px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+<nav class="navbar container">
+
+<a href="#inicio" class="logo">
+
+<div class="logo-icon">
+<i class="fa-solid fa-lightbulb"></i>
+</div>
+
+<div>
+<span>MALU</span> CREATIVA
+</div>
+
+</a>
+
+<button class="menu-btn" id="menuBtn">
+<i class="fa-solid fa-bars"></i>
+</button>
+
+<ul class="nav-menu" id="navMenu">
+
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#galeria">Proyectos</a></li>
+<li><a href="#nosotros">Nosotros</a></li>
+<li><a href="#contacto">Contacto</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="inicio">
+
+<div class="light light-one"></div>
+<div class="light light-two"></div>
+<div class="light light-three"></div>
+
+<div class="grid-background"></div>
+
+<div class="hero-content">
+
+<div class="hero-text">
+
+<div class="welcome-badge">
+<i class="fa-solid fa-sparkles"></i>
+Hola
+</div>
+
+<h1 class="welcome-title">
+
+¡Bienvenidos a la página web de
+
+<span class="gradient">
+MALU CREATIVA
+</span>
+
+</h1>
+
+<p class="welcome-description">
+
+Aquí podrás conocer algunos de nuestros
+proyectos realizados y descubrir todo lo
+que podemos crear para ti.
+
+</p>
+
+<div class="brand-name">
+<span>MALU</span> CREATIVA
+</div>
+
+<p class="brand-slogan">
+Ideas que toman forma.
+</p>
+
+<div class="creative-tags">
+
+<span>🎨 Maquetas</span>
+<span>🤖 Robótica</span>
+<span>♻️ Reciclaje</span>
+<span>📚 Educación</span>
+<span>🎉 Piñatas</span>
+
+</div>
+
+<div class="buttons">
+
+<a href="#galeria" class="btn btn-primary">
+<i class="fa-solid fa-images"></i>
+Ver nuestros proyectos
+</a>
+
+<a href="#contacto" class="btn btn-outline">
+<i class="fa-solid fa-location-dot"></i>
+Nuestra ubicación
+</a>
+
+</div>
+
+</div>
+
+
+<div class="creative-showcase">
+
+<div class="showcase-glow"></div>
+
+<div class="showcase-card card-one">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853344/Arquitectura1.jpg"
+alt="Proyecto de arquitectura">
+
+<div class="showcase-label">
+🏠 Arquitectura
+</div>
+
+</div>
+
+
+<div class="showcase-card card-two">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853345/Reciclaje1.jpg"
+alt="Traje reciclado">
+
+<div class="showcase-label">
+♻️ Reciclaje
+</div>
+
+</div>
+
+
+<div class="showcase-card card-three">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853348/IMG_20260815_201646.jpg"
+alt="Proyecto de robótica">
+
+<div class="showcase-label">
+🤖 Robótica
+</div>
+
+</div>
+
+
+<div class="showcase-center">
+
+<div class="center-icon">
+<i class="fa-solid fa-lightbulb"></i>
+</div>
+
+<strong>MALU</strong>
+<span>CREATIVA</span>
+
+</div>
+
+
+<div class="floating-symbol symbol-one">🎨</div>
+<div class="floating-symbol symbol-two">✨</div>
+<div class="floating-symbol symbol-three">💡</div>
+<div class="floating-symbol symbol-four">⭐</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SERVICIOS
+========================= -->
+
+<section class="section section-dark" id="servicios">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>Lo que hacemos</small>
+
+<h2>
+Creamos proyectos con <span>propósito</span>
+</h2>
+
+<p>
+Combinamos creatividad, diseño,
+tecnología y trabajo artesanal para
+convertir una idea en un proyecto real.
+</p>
+
+</div>
+
+
+<div class="services-grid">
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fa-solid fa-building"></i>
+</div>
+<h3>Maquetas de arquitectura</h3>
+<p>
+Representaciones arquitectónicas,
+viviendas, edificios y proyectos
+personalizados.
+</p>
+</div>
+
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fa-solid fa-robot"></i>
+</div>
+<h3>Robótica</h3>
+<p>
+Proyectos tecnológicos y prototipos
+para demostraciones y exposiciones.
+</p>
+</div>
+
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fa-solid fa-flask"></i>
+</div>
+<h3>Proyectos educativos</h3>
+<p>
+Modelos científicos, educativos
+y proyectos para exposiciones.
+</p>
+</div>
+
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fa-solid fa-recycle"></i>
+</div>
+<h3>Reciclaje</h3>
+<p>
+Trajes, figuras y proyectos
+elaborados con materiales reciclados.
+</p>
+</div>
+
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fa-solid fa-gift"></i>
+</div>
+<h3>Piñatas</h3>
+<p>
+Piñatas personalizadas para
+cumpleaños y celebraciones.
+</p>
+</div>
+
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fa-solid fa-palette"></i>
+</div>
+<h3>Carteles y manualidades</h3>
+<p>
+Trabajos decorativos, creativos
+y personalizados.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     GALERÍA
+========================= -->
+
+<section class="section gallery" id="galeria">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>Nuestro trabajo</small>
+
+<h2>
+Nuestros <span>proyectos</span>
+</h2>
+
+<p>
+Conoce algunos de los trabajos realizados
+por MALU CREATIVA.
+</p>
+
+</div>
+
+
+<div class="gallery-filters">
+
+<button class="filter-btn active" data-filter="todos">
+Todos
+</button>
+
+<button class="filter-btn" data-filter="arquitectura">
+Arquitectura
+</button>
+
+<button class="filter-btn" data-filter="robotica">
+Robótica
+</button>
+
+<button class="filter-btn" data-filter="educacion">
+Educación
+</button>
+
+<button class="filter-btn" data-filter="reciclaje">
+Reciclaje
+</button>
+
+<button class="filter-btn" data-filter="medioambiente">
+Medio ambiente
+</button>
+
+<button class="filter-btn" data-filter="pinatas">
+Piñatas
+</button>
+
+<button class="filter-btn" data-filter="carteles">
+Carteles
+</button>
+
+<button class="filter-btn" data-filter="manualidades">
+Manualidades
+</button>
+
+</div>
+
+
+<div class="gallery-grid">
+
+
+<!-- =================================================
+     PROYECTOS ORIGINALES
+================================================= -->
+
+
+<!-- 1 -->
+
+<div class="gallery-item"
+data-category="arquitectura"
+data-title="Maqueta arquitectónica">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853344/Arquitectura1.jpg"
+alt="Maqueta de arquitectura">
+
+</div>
+
+<div class="gallery-info">
+<small>Arquitectura</small>
+<h3>Maqueta arquitectónica</h3>
+<p>Proyecto realizado a escala.</p>
+</div>
+
+</div>
+
+
+<!-- 2 -->
+
+<div class="gallery-item"
+data-category="reciclaje"
+data-title="Traje reciclado">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853345/Reciclaje1.jpg"
+alt="Traje reciclado">
+
+</div>
+
+<div class="gallery-info">
+<small>Reciclaje</small>
+<h3>Traje reciclado</h3>
+<p>Diseño creativo elaborado con materiales reciclados.</p>
+</div>
+
+</div>
+
+
+<!-- 3 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Maqueta de la boca">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853346/Boca1.jpg"
+alt="Maqueta de la boca">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Maqueta de la boca</h3>
+<p>Modelo educativo para exposición.</p>
+</div>
+
+</div>
+
+
+<!-- 4 -->
+
+<div class="gallery-item"
+data-category="pinatas"
+data-title="Piñata número 6">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853347/IMG_20260815_201600.jpg"
+alt="Piñata número 6">
+
+</div>
+
+<div class="gallery-info">
+<small>Piñatas</small>
+<h3>Piñata número 6</h3>
+<p>Piñata personalizada para celebración.</p>
+</div>
+
+</div>
+
+
+<!-- 5 -->
+
+<div class="gallery-item"
+data-category="medioambiente"
+data-title="Cuidado del planeta">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853346/IMG_20260815_201615.jpg"
+alt="Maqueta del cuidado de la tierra">
+
+</div>
+
+<div class="gallery-info">
+<small>Medio ambiente</small>
+<h3>Cuidado del planeta</h3>
+<p>Maqueta educativa para concientización.</p>
+</div>
+
+</div>
+
+
+<!-- 6 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Pirámide alimenticia">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853347/IMG_20260815_201725.jpg"
+alt="Pirámide alimenticia">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Pirámide alimenticia</h3>
+<p>Material educativo sobre clasificación de alimentos.</p>
+</div>
+
+</div>
+
+
+<!-- 7 -->
+
+<div class="gallery-item"
+data-category="carteles"
+data-title="Cartel personalizado">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853348/IMG_20260815_201503.jpg"
+alt="Cartel personalizado">
+
+</div>
+
+<div class="gallery-info">
+<small>Carteles</small>
+<h3>Cartel personalizado</h3>
+<p>Diseño creativo para exposiciones y presentaciones.</p>
+</div>
+
+</div>
+
+
+<!-- 8 -->
+
+<div class="gallery-item"
+data-category="robotica"
+data-title="Proyecto de robótica">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853348/IMG_20260815_201646.jpg"
+alt="Proyecto de robótica">
+
+</div>
+
+<div class="gallery-info">
+<small>Robótica</small>
+<h3>Proyecto de robótica</h3>
+<p>Prototipo tecnológico para exposición.</p>
+</div>
+
+</div>
+
+
+<!-- 9 -->
+
+<div class="gallery-item"
+data-category="reciclaje"
+data-title="Tumi reciclado">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853349/IMG_20260815_201450.jpg"
+alt="Tumi reciclado">
+
+</div>
+
+<div class="gallery-info">
+<small>Reciclaje</small>
+<h3>Tumi reciclado</h3>
+<p>Representación creativa utilizando materiales reciclados.</p>
+</div>
+
+</div>
+
+
+<!-- 10 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Juegos didácticos">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786853860/Screenshot_2026-08-15-20-12-47-178_com.larus.wolf.jpg"
+alt="Juegos didácticos">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Juegos didácticos</h3>
+<p>Material educativo y creativo.</p>
+</div>
+
+</div>
+
+
+<!-- =================================================
+     NUEVOS VIDEOS
+================================================= -->
+
+
+<!-- 11 VIDEO CARTEL -->
+
+<div class="gallery-item video-item"
+data-category="carteles"
+data-title="Cartel por aniversario de colegio">
+
+<div class="video-container">
+
+<iframe
+src="https://player.cloudinary.com/embed/?cloud_name=osqgmaf1&public_id=Video_cartel"
+allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+allowfullscreen
+frameborder="0">
+</iframe>
+
+</div>
+
+<div class="gallery-info">
+<small>Carteles • Video</small>
+<h3>Cartel por aniversario de colegio</h3>
+<p>Video mostrando un cartel elaborado para el aniversario de un colegio.</p>
+</div>
+
+</div>
+
+
+<!-- 12 VIDEO RULETA -->
+
+<div class="gallery-item video-item"
+data-category="educacion"
+data-title="Ruleta educativa">
+
+<div class="video-container">
+
+<iframe
+src="https://player.cloudinary.com/embed/?cloud_name=osqgmaf1&public_id=Ruleta2"
+allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+allowfullscreen
+frameborder="0">
+</iframe>
+
+</div>
+
+<div class="gallery-info">
+<small>Educación • Video</small>
+<h3>Ruleta</h3>
+<p>Proyecto creativo de una ruleta.</p>
+</div>
+
+</div>
+
+
+<!-- 13 VIDEO MINI LAVADORA -->
+
+<div class="gallery-item video-item"
+data-category="educacion"
+data-title="Mini lavadora">
+
+<div class="video-container">
+
+<iframe
+src="https://player.cloudinary.com/embed/?cloud_name=osqgmaf1&public_id=Proyecto_de_mini_lavadora"
+allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+allowfullscreen
+frameborder="0">
+</iframe>
+
+</div>
+
+<div class="gallery-info">
+<small>Ciencias • Video</small>
+<h3>Mini lavadora</h3>
+<p>Proyecto de ciencias de una mini lavadora.</p>
+</div>
+
+</div>
+
+
+<!-- =================================================
+     NUEVAS IMÁGENES
+================================================= -->
+
+
+<!-- 14 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Aparato reproductor femenino">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900941/Aparato_Reproductor_Femenino.jpg"
+alt="Maqueta del aparato reproductor femenino">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Aparato reproductor femenino</h3>
+<p>Maqueta educativa del aparato reproductor femenino.</p>
+</div>
+
+</div>
+
+
+<!-- 15 -->
+
+<div class="gallery-item"
+data-category="reciclaje"
+data-title="Mandil de brócoli">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900882/Br%C3%B3coli.jpg"
+alt="Mandil de brócoli">
+
+</div>
+
+<div class="gallery-info">
+<small>Reciclaje</small>
+<h3>Mandil de brócoli</h3>
+<p>Diseño creativo inspirado en el brócoli.</p>
+</div>
+
+</div>
+
+
+<!-- 16 -->
+
+<div class="gallery-item"
+data-category="manualidades"
+data-title="Sombrero del Día del Niño">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900877/D%C3%ADa_del_ni%C3%B1o_2.jpg"
+alt="Sombrero del Día del Niño">
+
+</div>
+
+<div class="gallery-info">
+<small>Manualidades</small>
+<h3>Sombrero del Día del Niño</h3>
+<p>Sombrero alusivo a la celebración del Día del Niño.</p>
+</div>
+
+</div>
+
+
+<!-- 17 -->
+
+<div class="gallery-item"
+data-category="manualidades"
+data-title="Sombrilla del Día del Niño">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900871/D%C3%ADa_del_ni%C3%B1o_1.jpg"
+alt="Sombrilla del Día del Niño">
+
+</div>
+
+<div class="gallery-info">
+<small>Manualidades</small>
+<h3>Sombrilla del Día del Niño</h3>
+<p>Sombrilla decorativa alusiva al Día del Niño.</p>
+</div>
+
+</div>
+
+
+<!-- 18 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Esqueleto humano">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786901624/esqueleto_humano.jpg"
+alt="Esqueleto humano">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Esqueleto humano</h3>
+<p>Modelo educativo del esqueleto humano.</p>
+</div>
+
+</div>
+
+
+<!-- 19 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Sistema circulatorio 2">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900847/Sistema_circulatorio_2.jpg"
+alt="Sistema circulatorio">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Sistema circulatorio</h3>
+<p>Modelo educativo del sistema circulatorio.</p>
+</div>
+
+</div>
+
+
+<!-- 20 -->
+
+<div class="gallery-item"
+data-category="reciclaje"
+data-title="Botarga de gota de sangre">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900845/Botarga_de_gota_de_sangre.jpg"
+alt="Botarga de gota de sangre">
+
+</div>
+
+<div class="gallery-info">
+<small>Reciclaje</small>
+<h3>Botarga de gota de sangre 🩸</h3>
+<p>Disfraz creativo con temática educativa.</p>
+</div>
+
+</div>
+
+
+<!-- 21 -->
+
+<div class="gallery-item"
+data-category="arquitectura"
+data-title="Casa en miniatura">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900845/Arquitectura_3.jpg"
+alt="Casa en miniatura de dos pisos">
+
+</div>
+
+<div class="gallery-info">
+<small>Arquitectura</small>
+<h3>Casa en miniatura</h3>
+<p>Casa de dos pisos con cochera realizada a escala.</p>
+</div>
+
+</div>
+
+
+<!-- 22 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Sistema solar">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900844/Sistema_solar.jpg"
+alt="Sistema solar">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Sistema solar</h3>
+<p>Maqueta educativa del sistema solar.</p>
+</div>
+
+</div>
+
+
+<!-- 23 -->
+
+<div class="gallery-item"
+data-category="manualidades"
+data-title="Cómic dibujado a mano">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786901818/comic.jpg"
+alt="Cómic dibujado a mano">
+
+</div>
+
+<div class="gallery-info">
+<small>Manualidades</small>
+<h3>Cómic dibujado a mano</h3>
+<p>Trabajo artístico realizado a mano.</p>
+</div>
+
+</div>
+
+
+<!-- 24 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Sistema circulatorio">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900842/Sistema_circulatorio.jpg"
+alt="Modelo del sistema circulatorio">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Sistema circulatorio</h3>
+<p>Modelo educativo para exposición.</p>
+</div>
+
+</div>
+
+
+<!-- 25 -->
+
+<div class="gallery-item"
+data-category="reciclaje"
+data-title="Traje reciclado de la selva">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786902125/traje_reciclado2.jpg"
+alt="Traje reciclado de niña">
+
+</div>
+
+<div class="gallery-info">
+<small>Reciclaje</small>
+<h3>Traje reciclado de la selva</h3>
+<p>Traje elaborado con materiales reciclados y temática de la selva.</p>
+</div>
+
+</div>
+
+
+<!-- 26 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Tabla periódica">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900839/Tabla_peri%C3%B3dica.jpg"
+alt="Tabla periódica">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Tabla periódica</h3>
+<p>Material educativo sobre los elementos químicos.</p>
+</div>
+
+</div>
+
+
+<!-- 27 -->
+
+<div class="gallery-item"
+data-category="manualidades"
+data-title="Máscara del Chullachaqui">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900838/M%C3%A1scara.jpg"
+alt="Máscara del Chullachaqui">
+
+</div>
+
+<div class="gallery-info">
+<small>Manualidades</small>
+<h3>Máscara del Chullachaqui</h3>
+<p>Máscara inspirada en la cultura y tradición amazónica.</p>
+</div>
+
+</div>
+
+
+<!-- 28 -->
+
+<div class="gallery-item"
+data-category="medioambiente"
+data-title="Maqueta sobre la contaminación">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900837/IMG_20260816_121146.jpg"
+alt="Maqueta sobre la contaminación">
+
+</div>
+
+<div class="gallery-info">
+<small>Medio ambiente</small>
+<h3>Contaminación</h3>
+<p>Maqueta educativa sobre la contaminación ambiental.</p>
+</div>
+
+</div>
+
+
+<!-- 29 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Rotafolio prevención del VIH">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900836/Rotafolio.jpg"
+alt="Rotafolio sobre prevención del VIH">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Prevención del VIH</h3>
+<p>Rotafolio educativo sobre prevención del VIH.</p>
+</div>
+
+</div>
+
+
+<!-- 30 -->
+
+<div class="gallery-item"
+data-category="educacion"
+data-title="Átomo de litio">
+
+<div class="gallery-image">
+
+<img
+src="https://res.cloudinary.com/osqgmaf1/image/upload/v1786900836/Atomo_de_litio.jpg"
+alt="Átomo de litio">
+
+</div>
+
+<div class="gallery-info">
+<small>Educación</small>
+<h3>Átomo de litio</h3>
+<p>Modelo educativo de la estructura del átomo de litio.</p>
+</div>
+
+</div>
+
+
+</div>
+</div>
+
+</section>
+
+
+<!-- =========================
+     VISOR DE IMÁGENES
+========================= -->
+
+<div class="lightbox" id="lightbox">
+
+<button class="lightbox-close" id="lightboxClose">
+<i class="fa-solid fa-xmark"></i>
+</button>
+
+<button class="lightbox-prev" id="lightboxPrev">
+<i class="fa-solid fa-chevron-left"></i>
+</button>
+
+<img id="lightboxImage"
+src=""
+alt="Imagen ampliada">
+
+<button class="lightbox-next" id="lightboxNext">
+<i class="fa-solid fa-chevron-right"></i>
+</button>
+
+<div class="lightbox-title" id="lightboxTitle"></div>
+
+</div>
+
+
+<!-- =========================
+     NOSOTROS
+========================= -->
+
+<section class="section about" id="nosotros">
+
+<div class="container">
+
+<div class="about-grid">
+
+<div class="about-visual">
+<i class="fa-solid fa-lightbulb"></i>
+</div>
+
+<div class="about-content">
+
+<small>SOBRE MALU CREATIVA</small>
+
+<h2>
+Muchas ideas,
+<span class="gradient">
+una gran creatividad.
+</span>
+</h2>
+
+<p>
+MALU CREATIVA nació de la pasión
+por crear, diseñar y convertir
+ideas en proyectos reales.
+</p>
+
+<p>
+Elaboramos maquetas, proyectos
+científicos, robótica, arquitectura,
+trajes reciclados, piñatas,
+carteles, manualidades y trabajos
+personalizados.
+</p>
+
+<p>
+Trabajamos con dedicación para
+que cada proyecto tenga una
+presentación creativa y especial.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<strong>100%</strong>
+<span>Creatividad</span>
+</div>
+
+<div class="stat">
+<strong>∞</strong>
+<span>Ideas</span>
+</div>
+
+<div class="stat">
+<strong>1</strong>
+<span>Gran equipo</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PROCESO
+========================= -->
+
+<section class="section process">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>Nuestro proceso</small>
+
+<h2>
+De una idea a
+<span class="gradient">
+algo increíble
+</span>
+</h2>
+
+<p>
+Trabajamos contigo para transformar
+lo que imaginas en un proyecto real.
+</p>
+
+</div>
+
+
+<div class="process-grid">
+
+<div class="process-step">
+
+<div class="step-number">01</div>
+
+<div class="step-icon">
+<i class="fa-solid fa-comments"></i>
+</div>
+
+<h3>Cuéntanos tu idea</h3>
+
+<p>
+Explícanos qué necesitas,
+para qué lo necesitas y
+cuándo lo necesitas.
+</p>
+
+</div>
+
+
+<div class="process-step">
+
+<div class="step-number">02</div>
+
+<div class="step-icon">
+<i class="fa-solid fa-pencil-ruler"></i>
+</div>
+
+<h3>Diseñamos</h3>
+
+<p>
+Analizamos tu idea y pensamos
+la mejor forma de realizarla.
+</p>
+
+</div>
+
+
+<div class="process-step">
+
+<div class="step-number">03</div>
+
+<div class="step-icon">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+</div>
+
+<h3>Construimos</h3>
+
+<p>
+Elaboramos cuidadosamente
+cada parte del proyecto.
+</p>
+
+</div>
+
+
+<div class="process-step">
+
+<div class="step-number">04</div>
+
+<div class="step-icon">
+<i class="fa-solid fa-star"></i>
+</div>
+
+<h3>Entregamos</h3>
+
+<p>
+Tu proyecto queda listo
+para presentar.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CONTACTO
+========================= -->
+
+<section class="contact" id="contacto">
+
+<div class="container">
+
+<div class="contact-box">
+
+<h2>
+¿Tienes una idea?
+</h2>
+
+<p>
+Cuéntanos qué proyecto tienes
+en mente. Podemos ayudarte a
+convertir esa idea en algo
+creativo, original y especial.
+</p>
+
+
+<div class="location-box">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<h3>
+Estamos en Pucallpa
+</h3>
+
+<p>
+📍 Pucallpa – Yarinacocha,
+Ucayali, Perú
+</p>
+
+<p class="shipping">
+📦 También realizamos envíos
+a otras ciudades con coordinación
+y anticipación.
+</p>
+
+</div>
+
+
+<a
+href="https://maps.app.goo.gl/DBTjf5bQrNGAFypu7"
+target="_blank"
+class="map-btn">
+
+<i class="fa-solid fa-map-location-dot"></i>
+
+Ver nuestra ubicación en Google Maps
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-content">
+
+<div>
+
+<a href="#inicio" class="logo">
+
+<div class="logo-icon">
+<i class="fa-solid fa-lightbulb"></i>
+</div>
+
+<div>
+<span>MALU</span> CREATIVA
+</div>
+
+</a>
+
+<p class="footer-description">
+
+Creamos ideas, proyectos y
+experiencias que buscan
+sorprender.
+
+Maquetas, ciencia, robótica,
+arquitectura, reciclaje,
+piñatas y mucho más.
+
+</p>
+
+</div>
+
+
+<div>
+
+<h3>Información</h3>
+
+<div class="footer-links">
+
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Proyectos</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#contacto">Ubicación y envíos</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+© 2026 MALU CREATIVA.
+Todos los derechos reservados.
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+     WHATSAPP
+========================= -->
+
+<a
+href="https://wa.me/51955039728"
+target="_blank"
+class="whatsapp-float"
+aria-label="Contactar por WhatsApp">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<!-- =========================
+     MÚSICA
+========================= -->
+
+<audio id="musicaFondo" loop preload="auto">
+
+<source
+src="https://res.cloudinary.com/osqgmaf1/video/upload/v1786863088/Lunatic_Ideas.mp3"
+type="audio/mpeg">
+
+</audio>
+
+
+<script>
+
+/* =========================
+   MENÚ
+========================= */
+
+const menuBtn =
+document.getElementById("menuBtn");
+
+const navMenu =
+document.getElementById("navMenu");
+
+menuBtn.addEventListener("click",function(){
+
+navMenu.classList.toggle("active");
+
+});
+
+document.querySelectorAll(".nav-menu a").forEach(function(link){
+
+link.addEventListener("click",function(){
+
+navMenu.classList.remove("active");
+
+});
+
+});
+
+
+/* =========================
+   FILTROS
+========================= */
+
+const filterButtons =
+document.querySelectorAll(".filter-btn");
+
+const galleryItems =
+document.querySelectorAll(".gallery-item");
+
+filterButtons.forEach(function(button){
+
+button.addEventListener("click",function(){
+
+filterButtons.forEach(function(btn){
+
+btn.classList.remove("active");
+
+});
+
+button.classList.add("active");
+
+const filter =
+button.dataset.filter;
+
+galleryItems.forEach(function(item){
+
+if(
+filter === "todos" ||
+item.dataset.category === filter
+){
+
+item.style.display="block";
+
+}else{
+
+item.style.display="none";
+
+}
+
+});
+
+});
+
+});
+
+
+/* =========================
+   LIGHTBOX
+========================= */
+
+const lightbox =
+document.getElementById("lightbox");
+
+const lightboxImage =
+document.getElementById("lightboxImage");
+
+const lightboxTitle =
+document.getElementById("lightboxTitle");
+
+const lightboxClose =
+document.getElementById("lightboxClose");
+
+const lightboxPrev =
+document.getElementById("lightboxPrev");
+
+const lightboxNext =
+document.getElementById("lightboxNext");
+
+
+/*
+   SOLO TOMAMOS TARJETAS
+   QUE CONTENGAN IMÁGENES.
+   LOS VIDEOS NO ENTRAN AL VISOR.
+*/
+
+const imageItems =
+Array.from(document.querySelectorAll(
+".gallery-item:not(.video-item)"
+));
+
+let currentImage=0;
+
+
+/* ABRIR IMAGEN */
+
+imageItems.forEach(function(item,index){
+
+item.addEventListener("click",function(){
+
+currentImage=index;
+
+showImage(currentImage);
+
+lightbox.classList.add("active");
+
+});
+
+});
+
+
+/* MOSTRAR IMAGEN */
+
+function showImage(index){
+
+const item =
+imageItems[index];
+
+const image =
+item.querySelector("img");
+
+if(!image) return;
+
+lightboxImage.src=image.src;
+
+lightboxImage.alt=image.alt;
+
+lightboxTitle.textContent=
+item.dataset.title;
+
+}
+
+
+/* SIGUIENTE */
+
+lightboxNext.addEventListener("click",function(e){
+
+e.stopPropagation();
+
+currentImage++;
+
+if(currentImage>=imageItems.length){
+
+currentImage=0;
+
+}
+
+showImage(currentImage);
+
+});
+
+
+/* ANTERIOR */
+
+lightboxPrev.addEventListener("click",function(e){
+
+e.stopPropagation();
+
+currentImage--;
+
+if(currentImage<0){
+
+currentImage=imageItems.length-1;
+
+}
+
+showImage(currentImage);
+
+});
+
+
+/* CERRAR */
+
+lightboxClose.addEventListener("click",function(){
+
+lightbox.classList.remove("active");
+
+});
+
+
+/* CERRAR TOCANDO FONDO */
+
+lightbox.addEventListener("click",function(e){
+
+if(e.target===lightbox){
+
+lightbox.classList.remove("active");
+
+}
+
+});
+
+
+/* TECLADO */
+
+document.addEventListener("keydown",function(e){
+
+if(!lightbox.classList.contains("active")){
+
+return;
+
+}
+
+if(e.key==="Escape"){
+
+lightbox.classList.remove("active");
+
+}
+
+if(e.key==="ArrowRight"){
+
+currentImage++;
+
+if(currentImage>=imageItems.length){
+
+currentImage=0;
+
+}
+
+showImage(currentImage);
+
+}
+
+if(e.key==="ArrowLeft"){
+
+currentImage--;
+
+if(currentImage<0){
+
+currentImage=imageItems.length-1;
+
+}
+
+showImage(currentImage);
+
+}
+
+});
+
+
+/* =========================
+   MÚSICA
+========================= */
+
+const musica =
+document.getElementById("musicaFondo");
+
+function iniciarMusica(){
+
+musica.play().catch(function(){});
+
+}
+
+window.addEventListener("load",function(){
+
+iniciarMusica();
+
+});
+
+document.addEventListener(
+"click",
+iniciarMusica,
+{once:true}
+);
+
+document.addEventListener(
+"touchstart",
+iniciarMusica,
+{once:true}
+);
+
+</script>
+
+</body>
+</html>
